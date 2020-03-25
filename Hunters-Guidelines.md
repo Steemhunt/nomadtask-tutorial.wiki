@@ -1,5 +1,3 @@
-# Hunters Guidelines
-
 1. All quests have a set of rules and guidelines called Quest Instructions that hunters who join must follow in order to gain rewards. Makers have the right to reject submissions or deny to give rewards if the hunter has not met the rules and guidelines of the Quest.
 
 2. Once you have submitted your proof, your submission will wait for moderation by the maker directly. This process may take anywhere from a few hours up to 72 hours. If the maker does not perform the moderation process (approve or reject your submission) within 72 hours from the submitted date, it will be automatically approved.
