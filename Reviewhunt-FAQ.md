@@ -1,5 +1,3 @@
-# Reviewhunt FAQ
-
 This article addresses frequently-asked questions from using [Reviewhunt](https://review.hunt.town/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
 
 
