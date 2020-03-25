@@ -1,5 +1,3 @@
-# Makers Guidelines
-
 ## 1. Simple and Clear Quest Instructions
 Please make simple and clear quest instructions and proof examples. You will approve/reject hunter’s submission based on what you have outlined in your quest instructions. We can reverse the moderation result if we receive a complaint from the hunter and the rejection reasons are not clear.
 
