@@ -54,9 +54,6 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 - 기획돌이의 스타트업 고군분투기: [어서와, 채널구걸은 처음이지?](https://brunch.co.kr/@andrewyhc/121)
 - 기획돌이의 스타트업 고군분투기: [콜드메일링, 혁신적 방법](https://brunch.co.kr/@andrewyhc/122)
 
-### Video tutorials
--
-
 
 
 # Guidelines
