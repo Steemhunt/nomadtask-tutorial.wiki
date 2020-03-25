@@ -8,32 +8,52 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 ## English
 
 ### Articles
--
+- JonSnow: [ReviewHunt - Easy Rewards For Simple Tasks (Up to $80 in current tasks)](https://read.cash/@JonSnow/reviewhunt-easy-rewards-for-simple-tasks-up-to-80-in-current-tasks-e622b22b)
+
 ### Video tutorials
--
+- Aleena Rais Live: [Make Money Online On The Website - Reviewhunt || REVIEW & TUTORIAL](https://www.youtube.com/watch?v=5F2tcF2xOls)
+- Earn Money with Aiza (ENG Sub): [EARN UP $50 FREE MONEY per Quest! Paano kumita ng P2500 sa paggawa lang ng mga tasks?](https://www.youtube.com/watch?v=_mUAs6dlkbY)
+- Positive Chika (ENG Sub): [EARN MONEY COMPLETING SIMPLE TASKS](https://www.youtube.com/watch?v=UXzxyo0pD0U)
+- MissJen Vlogs (ENG Sub): [EARN FREE $20 BY COMPLETING SUPER SIMPLE TASK IN REVIEWHUNT](https://www.youtube.com/watch?v=4p4NfDqkmII)
+- Untung Droid (Spanish): [CUMA 5 MENIT LANGSUNG DIBAYAR DARI ReviewHunt](https://www.youtube.com/watch?v=gvK31qSWqV4&t=165s)
+- InverTec (Spanish): [REVIEWHUNT Gana Criptomonedas por Hacer Tareas Fáciles y Sencillas](https://www.youtube.com/watch?v=_OVwrFy4JhM)
 
 ## Korean
 
 ### Articles
--
+- 융곰: [10분이면 25달러 버는 직장인부업](https://blog.naver.com/ansyd9401/221865420273)
+- 쿠츠: [리뷰헌트 (Reviewhunt) 수익 후기 - 3주 50$](https://blog.naver.com/crazicat2/221847438711)
+- 코딩몬: [리뷰헌트 가입방법](https://meronic.tistory.com/7)
+- 다둥이 독일 아빠 (회원가입 구버전 내용 포함): [현실적인 직장인 부업 - 핸드폰으로 빠르게 돈 버는 리뷰헌트](https://jayreview.tistory.com/39)
+- Carbon12 (데이빗 출금): [리뷰헌트 돈 출금하기 - 헌트코인 편](https://blog.naver.com/smssohnn/221822343394)
+- 어빠머해 (고팍스 출금): [리뷰헌트 크레딧 고팍스 거래소 이더리움 이용한 실제 출금 후기](https://blog.naver.com/netitin/221834359372)
 
 ### Video tutorials
-- 닥터구구 돈버는 대학생: https://www.youtube.com/watch?v=KHKPTHlidn0
-- 포리얼TV: https://www.youtube.com/watch?v=5s0WUo8h9yE
-- 훈노보노: https://www.youtube.com/watch?v=InAAo7ucGG0
+- 닥터구구 돈버는 대학생: [역대급 부업 사이트 | 디지털노마드로 외화벌이 돈버는법](https://www.youtube.com/watch?v=KHKPTHlidn0)
+- 포리얼TV: [하루 30분으로 외화를 버는 꿀부업, 스팀헌트와 리뷰헌트 부업 얼마나 벌까?](https://www.youtube.com/watch?v=5s0WUo8h9yE)
+- 훈노보노: [내 방에서 돈 버는 법 | 디지털노마드? 티끌모아 태산?! 외화벌이&부업&재택알바 리뷰헌트](https://www.youtube.com/watch?v=InAAo7ucGG0)
 
 
 # Tutorial for Makers
 
 ## English
+
 ### Articles
--
+- Chesatochi: [Reviewhunt – a Great Opportunity to Collect the Crypto Hunt Token](https://trybe.one/reviewhunt-a-great-opportunity-to-collect-the-crypto-hunt-token/)
+
 ### Video tutorials
--
+- HUNT (Youtube quest tutorial): [How to get 2000+ subscribers within a week](https://www.youtube.com/watch?v=mYzKqIA2jyw)
+- HUNT (Promo video): [Turn your marketing mission into a game-like quest](https://www.youtube.com/watch?v=ntB9fls5fn8)
 
 ## Korean
 ### Articles
--
+- 디온: [리뷰헌트 메이커를 위한 사용자 가이드](https://steemit.com/hive-101145/@donekim/the-ultimate-guide-to-making-a-quest-on-reviewhunt)
+- 얌얌: [리뷰헌트 / 재택부업 퀘스트를 완료하기!](https://blog.naver.com/yunyeong93/221819691722)
+- jayplayco: [리뷰헌트 정식 런칭 - 간편한 퀘스트 완료로 직장인 부수입 가능](https://staging.busy.org/@jayplayco/5ygz9s-coinnews)
+- 기획돌이의 스타트업 고군분투기: [단기간내 넘버를 만들어야 하는 마케터/유튜버를 위한 팁](https://brunch.co.kr/@andrewyhc/123)
+- 기획돌이의 스타트업 고군분투기: [어서와, 채널구걸은 처음이지?](https://brunch.co.kr/@andrewyhc/121)
+- 기획돌이의 스타트업 고군분투기: [콜드메일링, 혁신적 방법](https://brunch.co.kr/@andrewyhc/122)
+
 ### Video tutorials
 -
 
