@@ -1,11 +1,11 @@
-# English
-## Articles
+## English
+### Articles
 -
-## Video tutorials
+### Video tutorials
 -
 
-# Korean
-## Articles
+## Korean
+### Articles
 -
-## Video tutorials
+### Video tutorials
 -
