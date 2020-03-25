@@ -1,40 +1,40 @@
-This article addresses frequently-asked questions from using [Reviewhunt](https://review.hunt.town/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
+This article addresses frequently-asked questions for using [Reviewhunt](https://review.hunt.town/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
 
 
 ## 1. Hunters
 
 ### How to work as a Hunter
 
-In Reviewhunt, you can earn rewards by completing marketing quests. The users who join the quest is called Hunter. The basic flow to complete the quest is as below:
+In Reviewhunt, you can earn rewards by completing marketing quests. The users who join the quest are called Hunters. The basic flow to complete the quest is as below:
 
 1. Explore ongoing quests on the [main page](https://review.hunt.town)
 2. Read the quest instruction carefully and click the join button
-3. Submit your quest proof within 24 hours on the submission pannel
+3. Submit your quest proof within 24 hours on the submission panel
 4. Once your submission is approved by the maker, you will earn the USD Point rewards that you can find on your “My Credit” page.
 
 
 ### When will my submission get approved?
 
-Your submission will be moderated by the maker who created the quest. The time taken for moderation will be dependent on each maker. If the maker won’t moderate your submission within 72 hours (meaning that the maker won’t decide to approve/reject yours within 72 hours), your submission will be approved automatically.
+Your submission will be moderated by the maker who created the quest. The time taken for moderation will depend on each maker. If the maker doesn’t moderate your submission within 72 hours (meaning that the maker hasn’t decided to approve/reject your submission within 72 hours), it will be approved automatically.
 
 
 ### My submission got approved. When will I get the rewards and where can I find them?
 
-Once your submission is approved by the maker, you will earn the quest reward in 4 hours from the approval. You can find your reward on My Credit tab on your profile page. Please note that your moderation result may change within the 4 hours until your reward gets paid. In other words, the maker can change the moderation result until the quest reward arrives on your My Credit.
+Once your submission is approved by the maker, you will earn the quest reward 4 hours after the approval. You can find your reward on the My Credit tab on your profile page. Please note that your moderation result could change during the 4 hours before your reward is paid. In other words, the maker can change the moderation result until the quest reward arrives on your My Credit page.
 
 
 ### What is USD Point and how can I withdraw my rewards?
 
-All quest reward units are based on the USD (United State Dollar) Point system. 1 USD Point represents 1 USD value of something. You can withdraw your rewards via cryptocurrency (HUNT or ETH). You will receive the same USD worth cryptocurrencies after deducting conversion fees into the crypto wallet that you input when you transfer. For more details about each withdrawal option, please check the following questions.
+All quest reward units are based on the USD (United State Dollar) Point system. 1 USD Point represents 1 USD of something. You can withdraw your rewards via cryptocurrency (HUNT or ETH). You will receive the same USD worth of cryptocurrencies (after deducting conversion fees) into the crypto wallet that you input when you transfer. For more details about each withdrawal option, please check the following questions.
 
 Steps to transfer your rewards:
 
-1. Put the recipient wallet address.
-2. Put the amount of the USD Point that you’re withdrawing.
-3. You will see the crypto amount that you will receive that is calculated at the market price after deducting fees.
+1. Put in the recipient wallet address.
+2. Put in the amount of the USD Point that you’re withdrawing.
+3. You will see the crypto amount that you will receive (calculated at the market price after deducting fees).
 4. Click the agreement and request transfer.
 
-Please check the address carefully before requesting a transfer and make sure that you're sending your tokens to the HUNT wallet on exchanges or ERC-20 supported wallet (HUNT Token Contract Address: 0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5). Reviewhunt is NOT responsible for any losses or damages, including those incurred from providing the wrong information.
+Please check the address carefully before requesting a transfer and make sure that you're sending your tokens to the HUNT wallet on exchanges or ERC-20 supported wallet (HUNT Token Contract Address: 0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5). Reviewhunt is NOT responsible for any losses or damages, including, but not limited to those incurred from providing the wrong information.
 
 
 ### What is HUNT token?
@@ -49,39 +49,39 @@ Ether is the cryptocurrency generated by the [Ethereum platform](https://ethereu
 
 ### I can’t find the tokens that I withdrew. Why?
 
-There may be related to the following issues.
+This may be related to the following issues:
 
-#### 1. You didn’t click the confirmation button on your email 
+#### 1. You didn’t click the confirmation button in your email 
 
-Due to security protection, we send you an email that has a confirmation button that you need to click after you request to transfer. If you don’t complete the confirmation within 30 minutes, the link will be expired. If so, you can resend the confirmation email on the withdrawals tab.
+Due to security protection, we send you an email that has a confirmation button that you need to click after you request to transfer. If you don’t complete the confirmation within 30 minutes, the link will expire. If so, you can resend the confirmation email on the withdrawals tab.
 
 #### 2. You put the wrong wallet address
 
 If you put someone else’s wallet address and the transaction status is running or sent, unfortunately, it is not possible for us to reverse because your transaction is already broadcasted to the blockchain network.
 
-If the transaction status is `email confirmation required` when you put the wrong address, please email us immediately via admin@hunt.town so that we can cancel the request.
+If the transaction status is `email confirmation required` and you put in the wrong address, please email us immediately via admin@hunt.town so that we can cancel the request.
 
 
 #### 3. Blockchain network is busy
 
-Your transfer request can be failed to broadcast when the blockchain network traffic is overloaded. In this case, your transaction status will say `in progress (takes longer than usual)` and you may also see `Dropped & Replaced` message on the Etherscan page.
+Your transfer request can fail to broadcast if the blockchain network traffic is overloaded. In this case, your transaction status will say `in progress (takes longer than usual)` and you may also see a `Dropped & Replaced` message on the Etherscan page.
 
-In this case, the team regularly check the status and broadcast your transaction again later on, so you don’t need to worry about (it may take 1 - 3 days to resend). When there is a unique network situation, the team announces via the [Discord](https://discord.gg/mWXpgks) and [Telegram](https://t.me/steemhunt) channel. Please check the announcement too.
+In this case, the team will regularly check the status and broadcast your transaction again later on, so you don’t need to keep checking (it may take 1 - 3 days to resend). When there is a unique network situation, the team will make an announcement via [Discord](https://discord.gg/mWXpgks) and [Telegram](https://t.me/steemhunt). 
 
 
 ### I didn’t click the confirmation button on the email for my withdrawal. Can I cancel the transfer request?
 
-Yes. In that case, please send an email via admin@hunt.town by including your Reviewhunt email ID in order to request the cancellation of your withdrawal transaction. Once you clicked the confirmation and it’s already broadcasted to the blockchain network, we’re not able to cancel your transaction.
+Yes. In that case, please send an email via admin@hunt.town by including your Reviewhunt email ID in order to request the cancellation of your withdrawal transaction. Once you click the confirmation and it’s already broadcasted to the blockchain network, we’re not able to cancel your transaction.
 
 
 ### Is there any minimum amount to withdraw my rewards?
 
-Technically there is no minimum amount set by us for you to withdraw your rewards. However, the transaction fee of $0.2 is required due to the Ethereum blockchain network usage (called Gas). Also, a wallet service that you’re using may require a minimum deposit amount. So, it’s better to withdraw a larger amount possible on each time for your safety.
+Technically there is no minimum amount set by us for you to withdraw your rewards. However, the transaction fee of $0.2 is required due to the Ethereum blockchain network usage (called Gas). Also, a wallet service that you’re using may require a minimum deposit amount. So, it’s less risky to withdraw a larger amount.
 
 
 ### What is Trust Score?
 
-Trust score is a measurable index that demonstrates how trustworthy a hunter is in relation to Reviewhunt activities. It is calculated based on many different criteria, but the number of possible alt accounts and the approval rate of submissions affect on your Trust Score the most. Reviewhunt runs a systematic algorithm to detect the alt operation from one single user. It’s not just based on the IP address so sharing an Internet connection with just few family members won’t affect your score. This score updates on a daily basis.
+Trust score is a measurable index that demonstrates how trustworthy a hunter is in relation to Reviewhunt activities. It is calculated based on many different criteria, but the number of possible alt accounts and the approval rate of submissions affect your Trust Score the most. Reviewhunt runs a systematic algorithm to detect the alt operation from one single user. It’s not just based on the IP address so sharing an Internet connection with just a few family members won’t affect your score. This score updates on a daily basis.
 
 
 ### I share the same IP address with other family members. Will my trust score be decreased?
@@ -91,12 +91,11 @@ We don’t detect the possibility of alt operation simply based on the same IP a
 
 ### What aspects can lower my Trust Score?
 
-Trust Score is calculated based on mostly the number of possible alt accounts and the approval rate of submissions. If you keep creating multiple Reviewhunt accounts (even with using VPN), our detection system will catch the pattern and your Trust Score will significantly drop. If you get many rejections or banned from a maker will also decrease your Trust Score.
-
+Trust Score is calculated mostly based on the number of possible alt accounts and the approval rate of submissions. If you keep creating multiple Reviewhunt accounts (even by using VPN), our detection system will catch the pattern and your Trust Score will significantly drop. Your Trust Score will also decrease If you get many rejections or are banned by a maker.
 
 ### My account got suspended/blacklisted. Why?
 
-We run a blacklist to prevent abusing of Rewards from the Quest activities and maintain a fair platform. If you commit any of the following actions, your account will be blacklisted.
+We run a blacklist to prevent the abuse of Rewards from Quest activities and maintain a fair platform. If you commit any of the following actions, your account will be blacklisted.
 
 1. Operate multiple alt accounts to submit multiple submissions from the same person by pretending to be a different person.
 2. Submit non-relevant proofs to the Quest instruction.
@@ -107,9 +106,9 @@ We run a blacklist to prevent abusing of Rewards from the Quest activities and m
 7. For any other reason(s) that may harm the overall Reviewhunt website and business operation.
 
 
-### Can I still use Reviewhunt even though my account has suspended?
+### Can I still use Reviewhunt even though my account has been suspended?
 
-Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please don’t try to appeal your blacklisted account when you clearly violated the rules mentioned above. If so, your email or chat account will be blocked in our community channels.**
+Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approvals or withdraw the USD Point displaying in the My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
 
 
 ### How can I delete my account?
@@ -229,7 +228,7 @@ Once your quest has met the criteria above, the "Request Refund" button will be 
 
 ### Is there any refund fee?
 
-When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
+When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
 
 
 ### What are the “working” hunters and “reserved rewards” mean?
