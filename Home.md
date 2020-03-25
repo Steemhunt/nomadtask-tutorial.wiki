@@ -40,8 +40,8 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 -
 
 # Guidelines
-- For hunters: https://review.hunt.town/guidelines/hunter
-- For makers: https://review.hunt.town/guidelines/maker
+- For hunters: https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Hunters-Guidelines
+- For makers: https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Makers-Guidelines
 
 # FAQ
-https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/FAQ.md
+https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Reviewhunt-FAQ
