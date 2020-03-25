@@ -8,6 +8,6 @@ We run a blacklist to prevent abusing of Rewards from the Quest activities and m
 6. Get blocked by three different makers
 7. For any other reason(s) that may harm the overall Reviewhunt website and business operation.
 
-Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mWXpgks). 
+Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mWXpgks).
 
-**Please don’t try to appeal your blacklisted account when you clearly violated the rules mentioned above. If so, your email or chat account will be blocked in our community channels.**
+**Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
