@@ -228,7 +228,7 @@ Once your quest has met the criteria above, the "Request Refund" button will be 
 
 ### Is there any refund fee?
 
-When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
+When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
 
 
 ### What do the terms “working” hunters and “reserved rewards” mean?
