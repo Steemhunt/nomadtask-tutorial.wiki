@@ -113,25 +113,25 @@ Even if you are blacklisted, you can still use our platform as a maker (creating
 
 ### How can I delete my account?
 
-You can find the Delete Account button on the bottom of Settings menu. Please note that we won’t be able to recover your account once the deletion is made.
+You can find the Delete Account button at the bottom of the Settings menu. Please note that we won’t be able to recover your account once it is deleted.
 
 
 ### I forgot my password.
 
-You can reset your password via https://review.hunt.town/forgot_password. We will send you an email that instructs how you can reset the password of your account.
+You can reset your password via https://review.hunt.town/forgot_password. We will send you an email that tells you how you can reset the password of your account.
 
 
 ### How can I change my email address?
 
-Once your email has already verified (meaning that your email address is identified as a genuine/unique address on Reviewhunt), you’re not able to change your email address. The only possible case that you can change your email address is when you made a type error of your address (so you couldn’t verify your email address). If you mistyped your address and want to update it, please send us the following information via admin@hunt.town.
+Once your email has already been verified (meaning that your email address is identified as a genuine/unique address on Reviewhunt), you’re not able to change your email address. It is only possible to change your email address if you have made a type error and as a result can’t verify your email address. If you have mistyped your address and want to update it, please send us the following information via admin@hunt.town.
 
-1. The old email address that you mistyped when you sign-up on Reviewhunt
-2. The correct email address that you want to update
+1. The old email address that you mistyped when you signed-up to Reviewhunt
+2. The correct email address that you want to update.
 
 
-### I followed all the necessary requirements that are addressed on the quest instruction, but my submission got rejected. What should I do?
+### I followed all the necessary requirements that are addressed in the quest instruction, but my submission got rejected. What should I do?
 
-You can appeal to the maker directly by sending an email. On the quest page, there is a section where you can type the reasons to appeal and send the email to the maker. You have to provide detailed reasons why your submission shouldn’t be rejected with 100 or more characters long. If the maker doesn’t respond to your legit appeal request, please report the case via admin@hunt.town. 
+You can appeal to the maker directly by sending an email. On the quest page, there is a section where you can type the reasons for your appeal and send the email to the maker. You have to provide detailed reasons why your submission shouldn’t be rejected with 100 or more characters. If the maker doesn’t respond to your legit appeal request, please report the case via admin@hunt.town. 
 
 
 
@@ -145,7 +145,7 @@ You can appeal to the maker directly by sending an email. On the quest page, the
 
 ### How does this work?
 
-Workers, also known as “Hunters,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Hunters receive their rewards in a form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Reviewhunt site (Gift cards and shop features are in progress).
+Workers, also known as “Hunters,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Hunters receive their rewards in the form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Reviewhunt site (Gift cards and shop features are in progress).
 
 
 ### What is the necessary information to create a quest?
@@ -153,21 +153,21 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 When you click the Create Quest button and choose your quest type, you will see a simple form to set your quest as below:
 
 **Quest Title**
-Make your quest title that briefly shows what this quest is about (e.g. Download X app and complete a sign up).
+Make a quest title that briefly shows what this quest is about (e.g. Download X app and complete a sign up).
 
 **Product or Subject Link**
-Put the target link that your quest is related to. It can be your website, an app page, a social/blog channel, a survey form, a referral link etc.
+Add the target link that your quest is related to. It can be your website, an app page, a social/blog channel, a survey form, a referral link etc.
 
 **Screenshots about your product (or the target subject)**
 You can upload multiple screenshots that show your product or the target site.
 
 **Select your target language**
 * All: Hunters from all countries will be able to join your quest
-* English only: You can limit only the hunters who understand English
-* Korean only: Only the Korean hunters will be able to join your quest
+* English only: Only hunters who understand English will be able to join your quest
+* Korean only: Only hunters who understand Korean will be able to join your quest
 
 **Types of proof**
-Hunters will submit materials to show that he/she has successfully completed the task that you requested via your quest instruction. You can choose what types of proof hunters should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
+Hunters will submit materials to show that he/she has successfully completed the task that you requested via your quest instructions. You can choose what types of proofs hunters should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
 
 **Quest Instruction**
 You should write simple and clear quest instructions. Any information that requires hunters to complete the quest should be included. In general, you may need to add this information:
@@ -180,12 +180,12 @@ You should write simple and clear quest instructions. Any information that requi
 You can provide a perfect example of the screenshot that includes all the criteria you’ve mentioned in your quest instruction. Only one example can be shown in order to minimise confusions.
 
 **Quest Reward**
-You can set the reward price per hunter who successfully completed your quest and got approved by you. The range is $0.1 to $1,000. If your set reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest.
+You can set the reward price per hunter who successfully completes your quest and gets approved by you. The range is $0.1 to $1,000. If your set reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest.
 
 
 ### What is Moderation?
 
-Moderation is a process that verifies each Proof submission in order to approve or reject the Proof submission based on the addressed requirements on your quest instruction.
+Moderation is a process that verifies each Proof submission in order to approve or reject the Proof submission based on the addressed requirements in your quest instruction.
 
 
 ### Is there any time limit to complete the moderation?
@@ -193,9 +193,9 @@ Moderation is a process that verifies each Proof submission in order to approve 
 You must complete the moderation process (approve or reject) for each submission **within 72 hours from the submitted date**. If you fail to approve/reject within the period, the Proof submission will be automatically approved, and the result is irreversible.
 
 
-### What are the rules that I should make sure when I reject some submission?
+### What are the rules for rejecting submissions?
 
-You can only reject hunter's submission based on what you’ve required in the quest instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Hunter whose rejection reason was not clearly described on your quest instruction, we may change the moderation result forcibly.
+You can only reject a hunters submission based on what you listed as a requirement in the quest instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Hunter whose rejection reason was not clearly described in your quest instructions, we may change the moderation result forcibly.
 
 
 ### I received an email saying “You have received an appeal to your recent moderation.” What should I do?
@@ -203,14 +203,14 @@ You can only reject hunter's submission based on what you’ve required in the q
 You may receive a request via your registered email from a hunter whose submission got rejected in order to change your moderation result. You should respond to the appeal and reply with a fair reason for rejection. If your quest instructions do not clearly address the reason for the rejection, you need to change the moderation result to approved.
 
 
-### I want to change some moderation result that I’ve made previously. Can I?
+### Can I change some moderation results that I’ve previously made?
 
-It’s case by case. First of all, you can approve some rejected submissions within the amount of your remaining budget. If you don’t have enough budget left, you may not be able to reverse the rejection to the approval status.
+It’s case by case. First of all, you can approve some rejected submissions if you have enough money left in the remaining budget. If you don’t have enough budget left, you may not be able to reverse the rejection to the approval status. However, you can add more funds to your budget so that you can approve a submission.
 
-On the other hand, you can also reject some approved submissions. The quest reward will be distributed to the hunter 4 hours after you have approved the submission. Until that time, you’re able to change the moderation result. Once the reward is distributed, you are not able to reject the approved submission.
+On the other hand, you can also reject some approved submissions before the reward has been distributed to the hunter. The quest reward will be distributed to the hunter 4 hours after you have approved the submission. Until that time, you’re able to change the moderation result. Once the reward is distributed, you are not able to reject the approved submission.
 
 
-### When my quest will be finished?
+### When will my quest be finished?
 
 Your quest will expire when there is not sufficient budget to accept more hunters to join. In this case, you can top up your budget to keep the quest running. If not, your quest will automatically finish.
 
@@ -231,11 +231,11 @@ Once your quest has met the criteria above, the "Request Refund" button will be 
 When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
 
 
-### What are the “working” hunters and “reserved rewards” mean?
+### What do the terms “working” hunters and “reserved rewards” mean?
 
-When a hunter joins your quest, he/she has 24 hours time limit to submit the quest proof. During that time, the quest reward is reserved for the hunter. The hunter who joined but didn’t submit the proof yet is called “working” hunter. If the hunter doesn’t submit the result within the time limit or got rejected, the reserved reward goes back to your quest reward pool. 
+When a hunter joins your quest, he/she has a 24 hour time limit to submit the quest proof. During that time, the quest reward is reserved for the hunter. The hunter who joined but didn’t submit the proof yet is called a “working” hunter. If the hunter doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your quest reward pool. 
 
 
 ### Can I use my USD Point rewards on My Credit to pay the quest creation?
 
-You cannot pay the quest creation from the rewards you earned from your hunter activities due to the legal issue. In order to use your rewards to pay the quest, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Reviewhunt coupon that can be directly used for the quest creation.
+You cannot pay the quest creation from the rewards you earned from your hunter activities due to legal issues. In order to use your rewards to pay the quest, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Reviewhunt coupon that can be directly used for the quest creation.
