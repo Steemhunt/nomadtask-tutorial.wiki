@@ -5,7 +5,7 @@ Please make simple and clear quest instructions and proof examples. You will app
 Please set an adequate amount of quest reward per approved submission. If your set reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest. Once you launch your quest, it is not possible to close your quest running until the quest budget has all been distributed.
 
 ## 3. Multiple Tasks in One Quest
-Do not include multiple tasks in one quest. One quest should have only one task (or a number of steps to complete the task). Please note that your quest can be deleted if the team concludes that your quest has multiple different tasks altogether in one quest.
+Do not include multiple tasks in one quest. One quest should have only one task (or a number of steps to complete the task). Please note that your quest can be deleted or we run forcible approvals if the team concludes that your quest has multiple different tasks altogether in one quest.
 
 ## 4. Reward Distribution
 The quest reward will be distributed to the hunter 4 hours after you have approved the submission. Once the reward is distributed, you are not able to change the result.
