@@ -44,6 +44,7 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 ### Video tutorials
 - HUNT (Youtube quest tutorial): [How to get 2000+ subscribers within a week](https://www.youtube.com/watch?v=mYzKqIA2jyw)
 - HUNT (Promo video): [Turn your marketing mission into a game-like quest](https://www.youtube.com/watch?v=ntB9fls5fn8)
+- CIARA ELAINE: [How To Get Subscribers On YouTube FAST 2020 | Get 1000 Subscribers in 2020](https://youtu.be/Z9IK94HU0Vc?t=353)
 
 ## Korean
 ### Articles
