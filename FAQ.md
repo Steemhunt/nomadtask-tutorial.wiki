@@ -9,7 +9,7 @@ In Reviewhunt, you can earn rewards by completing marketing quests. The users wh
 
 1. Explore ongoing quests on the [main page](https://review.hunt.town)
 2. Read the quest instruction carefully and click the join button
-3. Submit your quest proof within 24 hours on the submission panel
+3. Submit your quest proof within 24 hours (1 hour for Channel Boost and App Store Review quest types) on the submission panel
 4. Once your submission is approved by the maker, you will earn the USD Point rewards that you can find on your “My Credit” page.
 
 
