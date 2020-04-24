@@ -30,3 +30,6 @@ Please note that some services do not allow reward-based marketing services, inc
 
 ## 11. Request Refund
 When you request a refund, a daily deduction will be applied to your refundable amount to prevent a quest running too long in a low quality way. Your refundable amount will be calculated based on the “Remaining Balance” minus the daily deduction, which is calculated by 1/30th each day. For more details, please read the [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
+
+## 12. Editing Instructions
+When you edit/change your quest instructions, you are not able to reject a submission that followed the old instructions. If we receive a claim from the hunter whose submission was rejected because of a change in instructions, we may forcibly approve the submission for fairness.
