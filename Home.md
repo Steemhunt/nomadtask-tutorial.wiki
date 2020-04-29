@@ -21,6 +21,7 @@ Workers, also known as “Hunters,” can join the marketing tasks posted by mak
 ## Korean
 
 ### Articles
+- 동미미: [리뷰헌트 - 퀘스트 달성만 해도 수익발생? (인출과정 포함)](https://blog.naver.com/hz39094/221933736835)
 - 융곰: [10분이면 25달러 버는 직장인부업](https://blog.naver.com/ansyd9401/221865420273)
 - 쿠츠: [리뷰헌트 (Reviewhunt) 수익 후기 - 3주 50$](https://blog.naver.com/crazicat2/221847438711)
 - 코딩몬: [리뷰헌트 가입방법](https://meronic.tistory.com/7)
