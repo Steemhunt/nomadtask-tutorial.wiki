@@ -76,7 +76,7 @@ Yes. In that case, please send an email via admin@hunt.town by including your Re
 
 ### Is there any minimum amount to withdraw my rewards?
 
-Technically there is no minimum amount set by us for you to withdraw your rewards. However, the transaction fee of $0.2 is required due to the Ethereum blockchain network usage (called Gas). Also, a wallet service that you’re using may require a minimum deposit amount. So, it’s less risky to withdraw a larger amount.
+The minimum withdrawal amount is $3. The transaction fee of $0.2 is required due to the Ethereum blockchain network usage (called Gas). Also, a wallet service that you’re using may require a minimum deposit amount. So, it’s less risky to withdraw a larger amount.
 
 
 ### What is Trust Score?
