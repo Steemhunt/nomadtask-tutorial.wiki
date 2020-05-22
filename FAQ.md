@@ -9,7 +9,7 @@ In Reviewhunt, you can earn rewards by completing marketing quests. The users wh
 
 1. Explore ongoing quests on the [main page](https://review.hunt.town)
 2. Read the quest instruction carefully and click the join button
-3. Submit your quest proof within 24 hours (1 hour for Channel Boost and App Store Review quest types) on the submission panel
+3. Submit your quest proof before the deadline noted on the submission panel
 4. Once your submission is approved by the maker, you will earn the USD Point rewards that you can find on your “My Credit” page.
 
 
@@ -93,6 +93,23 @@ We don’t detect the possibility of alt operation simply based on the same IP a
 
 Trust Score is calculated mostly based on the number of possible alt accounts and the approval rate of submissions. If you keep creating multiple Reviewhunt accounts (even by using VPN), our detection system will catch the pattern and your Trust Score will significantly drop. Your Trust Score will also decrease If you get many rejections or are banned by a maker.
 
+
+### What benefits exist in relation to my Trust Score?
+
+Your Trust Score decides how much you can earn from the maximum pay-out of each quest. You can earn more rewards when your Trust Score is higher. Please see the reward ratio based on the Trust Score range below:
+
+| Trust Score | Reward Ratio |
+|-------------|--------------|
+| 80% or more | 1.0          |
+| 60% - 79%   | 0.8          |
+| 40% - 59%   | 0.6          |
+| 20% - 39%   | 0.4          |
+| 1% - 19%    | 0.2          |
+| 0%          | 0.0          |
+
+For example, if you have joined a quest that has $1 maximum pay-out per submission and your Trust Score is 65%, you will earn $0.8 when your submission gets approved ($1.0 * 0.8).
+
+
 ### My account got suspended/blacklisted. Why?
 
 We run a blacklist to prevent the abuse of Rewards from Quest activities and maintain a fair platform. If you commit any of the following actions, your account will be blacklisted.
@@ -140,7 +157,7 @@ You can appeal to the maker directly by sending an email. On the quest page, the
 
 ### What is Reviewhunt?
 
-[Reviewhunt](https://review.hunt.town/) is a on-demand marketing task marketplace that enables individuals and businesses (called “Makers”) to utilise crowdsourced workers to achieve their marketing missions such as promoting content or social channels, increasing downloads or new users, raising review content about their products/services, running a survey, and performing a beta test.
+[Reviewhunt](https://review.hunt.town/) is an on-demand marketing task marketplace that enables individuals and businesses (called “Makers”) to utilise crowdsourced workers to achieve their marketing missions such as promoting content or social channels, increasing downloads or new users, raising review content about their products/services, running a survey, and performing a beta test.
 
 
 ### How does this work?
@@ -179,8 +196,8 @@ You should write simple and clear quest instructions. Any information that requi
 **Example of the screenshot proof**
 You can provide a perfect example of the screenshot that includes all the criteria you’ve mentioned in your quest instruction. Only one example can be shown in order to minimise confusions.
 
-**Quest Reward**
-You can set the reward price per hunter who successfully completes your quest and gets approved by you. The range is $0.1 to $1,000. If your set reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest.
+**Minimum Quest Reward**
+You can set the minimum reward price per hunter who successfully completes your quest and gets approved by you. The range is $0.2 to $1,000. If your set reward is too low compared to the level of quest mission difficulty, hunters may not participate in your quest. Occasionally, Reviewhunt will increase the reward price (within your budget) in order to find more hunters to join and complete your quest as planned. When you decide on the minimum quest reward and total quest budget, you can see the range of estimation for your quest and the total number of hunters.
 
 
 ### What is Moderation?
@@ -233,7 +250,7 @@ When you request a refund, there will be an applied daily deduction to your refu
 
 ### What do the terms “working” hunters and “reserved rewards” mean?
 
-When a hunter joins your quest, he/she has a 24 hour time limit to submit the quest proof. During that time, the quest reward is reserved for the hunter. The hunter who joined but didn’t submit the proof yet is called a “working” hunter. If the hunter doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your quest reward pool. 
+When a hunter joins your quest, he/she has a time limit to submit the quest proof. During that time, the quest reward is reserved for the hunter. The hunter who joined but didn’t submit the proof yet is called a “working” hunter. If the hunter doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your quest reward pool. 
 
 
 ### Can I use my USD Point rewards on My Credit to pay the quest creation?
