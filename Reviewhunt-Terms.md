@@ -1,5 +1,5 @@
 # Reviewhunt Terms
-*(Last modified: January 29, 2020)*
+*(Last modified: May 22, 2020)*
 
 ## In this Terms:
 
@@ -215,16 +215,18 @@ We run a blacklist to prevent abusing of Rewards from the Quest activities and m
 3.  Plagiarise the content submitted.
 4.  Frequently appeal to the Maker without any valid appeal reasons.
 5.  Frequently interrupt the Quest operation by the Maker or the conduct of business.
-6.  for any other reason(s) that may harm on the overall Reviewhunt website and business operation.
+6.  Get blocked by three different makers.
+7.  Your Trust Score becomes 0%.
+8.  for any other reason(s) that may harm on the overall Reviewhunt website and business operation.
 
-Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy) . You can also appeal via #reviewhunt channel if you think you did not commit any of the actions above.
+Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). You can also appeal via #reviewhunt channel if you think you did not commit any of the actions above.
 
 ## Fees & Services
 
 We charge two types of fees to a Maker who creates a Quest as below:
 
-1.  Operation fee: Reviewhunt charges an 8% operation fee across all Quest Budgets. Please note that you may have a different operation fee if agreed upon by you and Reviewhunt.
-2.  Accounting ⁄ Conversion fee: Reviewhunt charges an additional 12% fee across all Quest Budgets for processing accounting procedures and⁄or converting between fiat and cryptographic currencies.
+1.  Operation fee: Reviewhunt charges a 5% operation fee across all Quest Budgets. Please note that you may have a different operation fee if agreed upon by you and Reviewhunt.
+2.  Accounting ⁄ Conversion fee: Reviewhunt charges an additional 5% fee across all Quest Budgets for processing accounting procedures and⁄or converting between fiat and cryptographic currencies.
 
 We may choose to temporarily change the fees for our services for promotional events (for example, discounts on memberships) or new services, and such changes are effective when we post a temporary promotional event or new service on the Website, or through promotional correspondence.
 
@@ -243,13 +245,13 @@ Quest is a general mission created by a Maker so that Hunters can perform a cert
 
 It is the Makers responsibility to fully understand each Quest category, and choose the right category for the task mission that the Maker set. Reviewhunt has no liability or responsibility for the misled or low quality Quest submissions due to the wrong category choice. The categories may be updated or deleted from time to time, and without notice.
 
-A Maker must read and agree to the Makers Guidelines before joining a Quest. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the Makers Guidelines.
+A Maker must read and agree to the [Makers Guidelines](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Makers-Guidelines) and [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy) before joining a Quest. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the [Makers Guidelines](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Makers-Guidelines).
 
 It is the Makers responsibility to provide well-written Quest Instructions for the Hunters who join and perform the Quest. The instruction must be simple and clear to understand, and describe all necessary information that the Hunter should know to provide the right Quest Proof. Makers are also responsible to provide a clear screenshot example that is approachable from the Hunter.
 
 Product or Subject Link that the Maker provides on the Quest description must be a valid and not a fraudulent link.
 
-All Proof submissions from Hunters who joined the Quest will be appeared on the Maker Dashboard section when a Maker runs a Quest. Makers must complete the moderation process (approve or reject) for each submission within 72 hours from the submitted date. If the Maker fails to approve⁄reject within the period, the Proof submission will be automatically approved, and the result is irreversible.
+All Proof submissions from Hunters who joined the Quest will appear on the Maker Dashboard section when a Maker runs a Quest. Makers must complete the moderation process (approve or reject) for each submission within 72 hours from the submitted date. If the Maker fails to approve⁄reject within the period, the Proof submission will be automatically approved, and the result is irreversible.
 
 Makers can only reject hunter's submission based on what the Maker has required in the Quest Instruction. Makers must provide a valid reason to reject the submission. If we receive an appeal from a Hunter whose rejection reason was not clearly described on the Quest Instruction, we may change the moderation result.
 
@@ -261,7 +263,7 @@ From the Quest operation, you may encounter an abusive or not preferable user. W
 
 A Quest reward will be distributed automatically to the Hunter's My Credit after 4 hours from the time when the Maker approve the Proof submission. The Quest will expire when there is not sufficient budget left to accept more Hunters to join. In this case, the Maker can add more budget to keep running the Quest. If not, the Quest will be finished.
 
-A Maker is responsible to set the right amount of the Quest Reward based on the level of completion. A reward that is too low may result in a low number of participants, which result in delaying Quest completion. In that case, the Maker is required to increase the Quest Reward. For the refund information about your quest budget as a Maker, please refer to the [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
+A Maker is responsible to set the right amount of the minimum Quest Reward based on the level of completion. The minimum reward that is too low may result in a low number of participants, which result in delaying Quest completion. For the refund information about your quest budget as a Maker, please refer to the [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
 
 ## Access & Interference
 
@@ -277,7 +279,7 @@ Additionally, you agree that you will not:
 
 ## Privacy
 
-We use your information as described in the Reviewhunt [Data Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Reviewhunt-Data-Policy) . If you object to your information being transferred or used in this way then you must not use our services. For the avoidance of doubt, your name and personal details shall be used for identity purposes in the normal course of conducting business in this online marketplace. This may include on invoices and purchase orders including but not limited to between transacting parties, including those automatically generated on awarding, accepting and payment.
+We use your information as described in the Reviewhunt [Data Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Reviewhunt-Data-Policy). If you object to your information being transferred or used in this way then you must not use our services. For the avoidance of doubt, your name and personal details shall be used for identity purposes in the normal course of conducting business in this online marketplace. This may include on invoices and purchase orders including but not limited to between transacting parties, including those automatically generated on awarding, accepting and payment.
 
 ## Indemnity
 
