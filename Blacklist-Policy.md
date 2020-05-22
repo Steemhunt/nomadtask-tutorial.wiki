@@ -5,8 +5,9 @@ We run a blacklist to prevent abusing of Rewards from the Quest activities and m
 3. Plagiarise the content submitted.
 4. Frequently appeal to the Maker without any valid appeal reasons.
 5. Frequently interrupt the Quest operation by the Maker or the conduct of business.
-6. Get blocked by three different makers
-7. For any other reason(s) that may harm the overall Reviewhunt website and business operation.
+6. Get blocked by three different makers.
+7. Your Trust Score becomes 0%.
+8. For any other reason(s) that may harm the overall Reviewhunt website and business operation.
 
 Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mWXpgks).
 
