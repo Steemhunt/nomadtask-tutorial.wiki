@@ -1,8 +1,8 @@
 ## 1. Simple and Clear Quest Instructions
-Please make simple and clear quest instructions and proof examples. You will approve/reject hunter’s submission based on what you have outlined in your quest instructions. We can reverse the moderation result if we receive a complaint from the hunter and the rejection reasons are not clear.
+Please make simple and clear quest instructions and proof examples. You will approve/reject hunter’s submission based on what you have outlined in your quest instructions. We can reverse the moderation result if we receive a complaint from the hunter and the rejection reasons are not clear. You can only reject a submission if it does not meet the requirements outlined in your quest instructions. If you reject a submission that has correctly followed your guidelines, we can forcibly approve it without notice. In other words, you should not reject a submission for any reason that is not clearly outlined in your quest instructions. If you reject a submission in this way, we can forcibly approve it without notice.
 
-## 2. Adequate Quest Reward Level
-Please set an adequate amount of quest reward per approved submission. If your set reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest. Once you launch your quest, it is not possible to close your quest running until the quest budget has all been distributed.
+## 2. Adequate Minimum Quest Reward Level
+Please set an adequate minimum amount of quest reward per approved submission. If your set the minimum reward is too low compared to the level of accomplishment of the quest mission, hunters may not participate in your quest. Once you launch your quest, it is not possible to close your quest running until the quest budget has all been distributed.
 
 ## 3. Multiple Tasks in One Quest
 Do not include multiple tasks in one quest. One quest should have only one task (or a number of steps to complete the task). Please note that your quest can be deleted or we run forcible approvals if the team concludes that your quest has multiple different tasks altogether in one quest.
