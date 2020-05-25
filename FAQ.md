@@ -107,7 +107,7 @@ Your Trust Score decides how much you can earn from the maximum pay-out of each 
 | 1% - 19%    | 0.2          |
 | 0%          | 0.0          |
 
-For example, if you have joined a quest that has $1 maximum pay-out per submission and your Trust Score is 65%, you will earn $0.8 when your submission gets approved ($1.0 * 0.8).
+For example, if you have joined a quest that has $1 maximum payout per submission and your Trust Score is 65%, you will earn $0.8 when your submission gets approved ($1.0 * 0.8).
 
 
 ### My account got suspended/blacklisted. Why?
