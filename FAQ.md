@@ -256,3 +256,10 @@ When a hunter joins your quest, he/she has a time limit to submit the quest proo
 ### Can I use my USD Point rewards on My Credit to pay the quest creation?
 
 You cannot pay the quest creation from the rewards you earned from your hunter activities due to legal issues. In order to use your rewards to pay the quest, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Reviewhunt coupon that can be directly used for the quest creation.
+
+
+### Why does the maximum payout increase over time?
+
+Reviewhunt increases the maximum reward price within your budget in order to make your quest more appealing for hunters to join and complete your quest. The increase rate varies on multiple factors, such as the level of completion, target duration of the quest, performance data, etc. When you initially make your quest, Reviewhunt shows you the estimated price range and the range of total participants. The final result of your quest is guaranteed to be in the range of the given estimation. The maximum reward price may increase faster when your quest completion period is shorter and/or participation rate is low.
+
+
