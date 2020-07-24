@@ -1,31 +1,31 @@
-This article addresses frequently-asked questions for using [Reviewhunt](https://review.hunt.town/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
+This article addresses frequently-asked questions for using [Nomadtask](http://nomadtask.com/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
 
 
 ## 1. Hunters
 
-### How to work as a Hunter
+### How to work as a Worker
 
-In Reviewhunt, you can earn rewards by completing marketing quests. The users who join the quest are called Hunters. The basic flow to complete the quest is as below:
+In Nomadtask, you can earn rewards by completing marketing quests. The users who join the task are called Hunters. The basic flow to complete the task is as below:
 
-1. Explore ongoing quests on the [main page](https://review.hunt.town)
-2. Read the quest instruction carefully and click the join button
-3. Submit your quest proof before the deadline noted on the submission panel
+1. Explore ongoing quests on the [main page](https://nomadtask.com)
+2. Read the task instruction carefully and click the join button
+3. Submit your task proof before the deadline noted on the submission panel
 4. Once your submission is approved by the maker, you will earn the USD Point rewards that you can find on your “My Credit” page.
 
 
 ### When will my submission get approved?
 
-Your submission will be moderated by the maker who created the quest. The time taken for moderation will depend on each maker. If the maker doesn’t moderate your submission within 72 hours (meaning that the maker hasn’t decided to approve/reject your submission within 72 hours), it will be approved automatically.
+Your submission will be moderated by the maker who created the task. The time taken for moderation will depend on each maker. If the maker doesn’t moderate your submission within 72 hours (meaning that the maker hasn’t decided to approve/reject your submission within 72 hours), it will be approved automatically.
 
 
 ### My submission got approved. When will I get the rewards and where can I find them?
 
-Once your submission is approved by the maker, you will earn the quest reward 4 hours after the approval. You can find your reward on the My Credit tab on your profile page. Please note that your moderation result could change during the 4 hours before your reward is paid. In other words, the maker can change the moderation result until the quest reward arrives on your My Credit page.
+Once your submission is approved by the maker, you will earn the task reward 4 hours after the approval. You can find your reward on the My Credit tab on your profile page. Please note that your moderation result could change during the 4 hours before your reward is paid. In other words, the maker can change the moderation result until the task reward arrives on your My Credit page.
 
 
 ### What is USD Point and how can I withdraw my rewards?
 
-All quest reward units are based on the USD (United State Dollar) Point system. 1 USD Point represents 1 USD of something. You can withdraw your rewards via cryptocurrency (HUNT or ETH). You will receive the same USD worth of cryptocurrencies (after deducting conversion fees) into the crypto wallet that you input when you transfer. For more details about each withdrawal option, please check the following questions.
+All task reward units are based on the USD (United State Dollar) Point system. 1 USD Point represents 1 USD of something. You can withdraw your rewards via cryptocurrency (HUNT or ETH). You will receive the same USD worth of cryptocurrencies (after deducting conversion fees) into the crypto wallet that you input when you transfer. For more details about each withdrawal option, please check the following questions.
 
 Steps to transfer your rewards:
 
@@ -34,7 +34,7 @@ Steps to transfer your rewards:
 3. You will see the crypto amount that you will receive (calculated at the market price after deducting fees).
 4. Click the agreement and request transfer.
 
-Please check the address carefully before requesting a transfer and make sure that you're sending your tokens to the HUNT wallet on exchanges or ERC-20 supported wallet (HUNT Token Contract Address: 0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5). Reviewhunt is NOT responsible for any losses or damages, including, but not limited to those incurred from providing the wrong information.
+Please check the address carefully before requesting a transfer and make sure that you're sending your tokens to the HUNT wallet on exchanges or ERC-20 supported wallet (HUNT Token Contract Address: 0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5). Nomadtask is NOT responsible for any losses or damages, including, but not limited to those incurred from providing the wrong information.
 
 
 ### What is HUNT token?
@@ -71,7 +71,7 @@ In this case, the team will regularly check the status and broadcast your transa
 
 ### I didn’t click the confirmation button on the email for my withdrawal. Can I cancel the transfer request?
 
-Yes. In that case, please send an email via admin@hunt.town by including your Reviewhunt email ID in order to request the cancellation of your withdrawal transaction. Once you click the confirmation and it’s already broadcasted to the blockchain network, we’re not able to cancel your transaction.
+Yes. In that case, please send an email via admin@hunt.town by including your Nomadtask email ID in order to request the cancellation of your withdrawal transaction. Once you click the confirmation and it’s already broadcasted to the blockchain network, we’re not able to cancel your transaction.
 
 
 ### Is there any minimum amount to withdraw my rewards?
@@ -81,7 +81,7 @@ The minimum withdrawal amount is $3. The transaction fee of $0.2 is required due
 
 ### What is Trust Score?
 
-Trust score is a measurable index that demonstrates how trustworthy a hunter is in relation to Reviewhunt activities. It is calculated based on many different criteria, but the number of possible alt accounts and the approval rate of submissions affect your Trust Score the most. Reviewhunt runs a systematic algorithm to detect the alt operation from one single user. It’s not just based on the IP address so sharing an Internet connection with just a few family members won’t affect your score. This score updates on a daily basis.
+Trust score is a measurable index that demonstrates how trustworthy a worker is in relation to Nomadtask activities. It is calculated based on many different criteria, but the number of possible alt accounts and the approval rate of submissions affect your Trust Score the most. Nomadtask runs a systematic algorithm to detect the alt operation from one single user. It’s not just based on the IP address so sharing an Internet connection with just a few family members won’t affect your score. This score updates on a daily basis.
 
 
 ### I share the same IP address with other family members. Will my trust score be decreased?
@@ -91,12 +91,12 @@ We don’t detect the possibility of alt operation simply based on the same IP a
 
 ### What aspects can lower my Trust Score?
 
-Trust Score is calculated mostly based on the number of possible alt accounts and the approval rate of submissions. If you keep creating multiple Reviewhunt accounts (even by using VPN), our detection system will catch the pattern and your Trust Score will significantly drop. Your Trust Score will also decrease If you get many rejections or are banned by a maker.
+Trust Score is calculated mostly based on the number of possible alt accounts and the approval rate of submissions. If you keep creating multiple Nomadtask accounts (even by using VPN), our detection system will catch the pattern and your Trust Score will significantly drop. Your Trust Score will also decrease If you get many rejections or are banned by a maker.
 
 
 ### What benefits exist in relation to my Trust Score?
 
-Your Trust Score decides how much you can earn from the maximum pay-out of each quest. You can earn more rewards when your Trust Score is higher. Please see the reward ratio based on the Trust Score range below:
+Your Trust Score decides how much you can earn from the maximum pay-out of each task. You can earn more rewards when your Trust Score is higher. Please see the reward ratio based on the Trust Score range below:
 
 | Trust Score | Reward Ratio |
 |-------------|--------------|
@@ -107,25 +107,27 @@ Your Trust Score decides how much you can earn from the maximum pay-out of each 
 | 1% - 19%    | 0.2          |
 | 0%          | 0.0          |
 
-For example, if you have joined a quest that has $1 maximum payout per submission and your Trust Score is 65%, you will earn $0.8 when your submission gets approved ($1.0 * 0.8).
+For example, if you have joined a task that has $1 maximum payout per submission and your Trust Score is 65%, you will earn $0.8 when your submission gets approved ($1.0 * 0.8).
 
 
 ### My account got suspended/blacklisted. Why?
 
-We run a blacklist to prevent the abuse of Rewards from Quest activities and maintain a fair platform. If you commit any of the following actions, your account will be blacklisted.
+We run a blacklist to prevent the abuse of Rewards from Task activities and maintain a fair platform. If you commit any of the following actions, your account will be blacklisted.
 
 1. Operate multiple alt accounts to submit multiple submissions from the same person by pretending to be a different person.
-2. Submit non-relevant proofs to the Quest instruction.
+2. Submit non-relevant proofs to the Task instruction.
 3. Plagiarise the content submitted.
 4. Frequently appeal to the Maker without any valid appeal reasons.
-5. Frequently interrupt the Quest operation by the Maker or the conduct of business.
-6. Get blocked by three different makers
-7. For any other reason(s) that may harm the overall Reviewhunt website and business operation.
+5. Frequently interrupt the Task operation by the Maker or the conduct of business.
+6. Get blocked by three different makers.
+7. Your Trust Score becomes 0%.
+8. Fake your country information or use a tool to fool the system.
+9. For any other reason(s) that may harm the overall Nomadtask website and business operation.
 
 
-### Can I still use Reviewhunt even though my account has been suspended?
+### Can I still use Nomadtask even though my account has been suspended?
 
-Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Quest approvals or withdraw the USD Point displaying in the My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
+Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Task approvals or withdraw the USD Point displaying in the My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
 
 
 ### How can I delete my account?
@@ -135,74 +137,74 @@ You can find the Delete Account button at the bottom of the Settings menu. Pleas
 
 ### I forgot my password.
 
-You can reset your password via https://review.hunt.town/forgot_password. We will send you an email that tells you how you can reset the password of your account.
+You can reset your password via http://nomadtask.com/forgot_password. We will send you an email that tells you how you can reset the password of your account.
 
 
 ### How can I change my email address?
 
-Once your email has already been verified (meaning that your email address is identified as a genuine/unique address on Reviewhunt), you’re not able to change your email address. It is only possible to change your email address if you have made a type error and as a result can’t verify your email address. If you have mistyped your address and want to update it, please send us the following information via admin@hunt.town.
+Once your email has already been verified (meaning that your email address is identified as a genuine/unique address on Nomadtask), you’re not able to change your email address. It is only possible to change your email address if you have made a type error and as a result can’t verify your email address. If you have mistyped your address and want to update it, please send us the following information via admin@hunt.town.
 
-1. The old email address that you mistyped when you signed-up to Reviewhunt
+1. The old email address that you mistyped when you signed-up to Nomadtask
 2. The correct email address that you want to update.
 
 
-### I followed all the necessary requirements that are addressed in the quest instruction, but my submission got rejected. What should I do?
+### I followed all the necessary requirements that are addressed in the task instruction, but my submission got rejected. What should I do?
 
-You can appeal to the maker directly by sending an email. On the quest page, there is a section where you can type the reasons for your appeal and send the email to the maker. You have to provide detailed reasons why your submission shouldn’t be rejected with 100 or more characters. If the maker doesn’t respond to your legit appeal request, please report the case via admin@hunt.town. 
+You can appeal to the maker directly by sending an email. On the task page, there is a section where you can type the reasons for your appeal and send the email to the maker. You have to provide detailed reasons why your submission shouldn’t be rejected with 100 or more characters. If the maker doesn’t respond to your legit appeal request, please report the case via admin@hunt.town. 
 
 
 
 ## 2. Makers
 
 
-### What is Reviewhunt?
+### What is Nomadtask?
 
-[Reviewhunt](https://review.hunt.town/) is an on-demand marketing task marketplace that enables individuals and businesses (called “Makers”) to utilise crowdsourced workers to achieve their marketing missions such as promoting content or social channels, increasing downloads or new users, raising review content about their products/services, running a survey, and performing a beta test.
+[Nomadtask](https://nomadtask.com/) is an on-demand marketing task marketplace that enables individuals and businesses (called “Makers”) to utilise crowdsourced workers to achieve their marketing missions such as promoting content or social channels, increasing downloads or new users, raising review content about their products/services, running a survey, and performing a beta test.
 
 
 ### How does this work?
 
-Workers, also known as “Hunters,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Hunters receive their rewards in the form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Reviewhunt site (Gift cards and shop features are in progress).
+Workers, also known as “Hunters,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Hunters receive their rewards in the form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Nomadtask site (Gift cards and shop features are in progress).
 
 
-### What is the necessary information to create a quest?
+### What is the necessary information to create a task?
 
-When you click the Create Quest button and choose your quest type, you will see a simple form to set your quest as below:
+When you click the Create Task button and choose your task type, you will see a simple form to set your task as below:
 
-**Quest Title**
-Make a quest title that briefly shows what this quest is about (e.g. Download X app and complete a sign up).
+**Task Title**
+Make a task title that briefly shows what this task is about (e.g. Download X app and complete a sign up).
 
 **Product or Subject Link**
-Add the target link that your quest is related to. It can be your website, an app page, a social/blog channel, a survey form, a referral link etc.
+Add the target link that your task is related to. It can be your website, an app page, a social/blog channel, a survey form, a referral link etc.
 
 **Screenshots about your product (or the target subject)**
 You can upload multiple screenshots that show your product or the target site.
 
 **Select your target language**
-* All: Hunters from all countries will be able to join your quest
-* English only: Only hunters who understand English will be able to join your quest
-* Korean only: Only hunters who understand Korean will be able to join your quest
+* All: Hunters from all countries will be able to join your task
+* English only: Only hunters who understand English will be able to join your task
+* Korean only: Only hunters who understand Korean will be able to join your task
 
 **Types of proof**
-Hunters will submit materials to show that he/she has successfully completed the task that you requested via your quest instructions. You can choose what types of proofs hunters should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
+Hunters will submit materials to show that he/she has successfully completed the task that you requested via your task instructions. You can choose what types of proofs hunters should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
 
-**Quest Instruction**
-You should write simple and clear quest instructions. Any information that requires hunters to complete the quest should be included. In general, you may need to add this information:
+**Task Instruction**
+You should write simple and clear task instructions. Any information that requires hunters to complete the task should be included. In general, you may need to add this information:
 
-1. Steps to complete the quest mission
+1. Steps to complete the task mission
 2. Requirements for the proof submission (How to prepare the proof materials)
 3. Rules about rejection
 
 **Example of the screenshot proof**
-You can provide a perfect example of the screenshot that includes all the criteria you’ve mentioned in your quest instruction. Only one example can be shown in order to minimise confusions.
+You can provide a perfect example of the screenshot that includes all the criteria you’ve mentioned in your task instruction. Only one example can be shown in order to minimise confusions.
 
-**Minimum Quest Reward**
-You can set the minimum reward price per hunter who successfully completes your quest and gets approved by you. The range is $0.2 to $1,000. If your set reward is too low compared to the level of quest mission difficulty, hunters may not participate in your quest. Occasionally, Reviewhunt will increase the reward price (within your budget) in order to find more hunters to join and complete your quest as planned. When you decide on the minimum quest reward and total quest budget, you can see the range of estimation for your quest and the total number of hunters.
+**Minimum Task Reward**
+You can set the minimum reward price per worker who successfully completes your task and gets approved by you. The range is $0.2 to $1,000. If your set reward is too low compared to the level of task mission difficulty, hunters may not participate in your task. Occasionally, Nomadtask will increase the reward price (within your budget) in order to find more hunters to join and complete your task as planned. When you decide on the minimum task reward and total task budget, you can see the range of estimation for your task and the total number of hunters.
 
 
 ### What is Moderation?
 
-Moderation is a process that verifies each Proof submission in order to approve or reject the Proof submission based on the addressed requirements in your quest instruction.
+Moderation is a process that verifies each Proof submission in order to approve or reject the Proof submission based on the addressed requirements in your task instruction.
 
 
 ### Is there any time limit to complete the moderation?
@@ -212,54 +214,52 @@ You must complete the moderation process (approve or reject) for each submission
 
 ### What are the rules for rejecting submissions?
 
-You can only reject a hunters submission based on what you listed as a requirement in the quest instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Hunter whose rejection reason was not clearly described in your quest instructions, we may change the moderation result forcibly.
+You can only reject a hunters submission based on what you listed as a requirement in the task instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Worker whose rejection reason was not clearly described in your task instructions, we may change the moderation result forcibly.
 
 
 ### I received an email saying “You have received an appeal to your recent moderation.” What should I do?
 
-You may receive a request via your registered email from a hunter whose submission got rejected in order to change your moderation result. You should respond to the appeal and reply with a fair reason for rejection. If your quest instructions do not clearly address the reason for the rejection, you need to change the moderation result to approved.
+You may receive a request via your registered email from a worker whose submission got rejected in order to change your moderation result. You should respond to the appeal and reply with a fair reason for rejection. If your task instructions do not clearly address the reason for the rejection, you need to change the moderation result to approved.
 
 
 ### Can I change some moderation results that I’ve previously made?
 
 It’s case by case. First of all, you can approve some rejected submissions if you have enough money left in the remaining budget. If you don’t have enough budget left, you may not be able to reverse the rejection to the approval status. However, you can add more funds to your budget so that you can approve a submission.
 
-On the other hand, you can also reject some approved submissions before the reward has been distributed to the hunter. The quest reward will be distributed to the hunter 4 hours after you have approved the submission. Until that time, you’re able to change the moderation result. Once the reward is distributed, you are not able to reject the approved submission.
+On the other hand, you can also reject some approved submissions before the reward has been distributed to the worker. The task reward will be distributed to the worker 4 hours after you have approved the submission. Until that time, you’re able to change the moderation result. Once the reward is distributed, you are not able to reject the approved submission.
 
 
-### When will my quest be finished?
+### When will my task be finished?
 
-Your quest will expire when there is not sufficient budget to accept more hunters to join. In this case, you can top up your budget to keep the quest running. If not, your quest will automatically finish.
+Your task will expire when there is not sufficient budget to accept more hunters to join. In this case, you can top up your budget to keep the task running. If not, your task will automatically finish.
 
 
 ### I want to request a refund. How?
 
 Please note that you can only request a refund after meeting the following conditions:
 
-1. You should pause the quest.
-2. All pending hunters who have joined the quest but did not submit their proof yet must be moderated. It may take up to 24 hours after pausing your quest for the pending hunters to complete the quest.
+1. You should pause the task.
+2. All pending hunters who have joined the task but did not submit their proof yet must be moderated. It may take up to 24 hours after pausing your task for the pending hunters to complete the task.
 3. You should finish all the moderation properly.
 
-Once your quest has met the criteria above, the "Request Refund" button will be active and you can claim your refundable amount. The refund will be processed via the same method of payment. The conversion rate is calculated based on the average market price in the previous 24 hours.
+Once your task has met the criteria above, the "Request Refund" button will be active and you can claim your refundable amount. The refund will be processed via the same method of payment. The conversion rate is calculated based on the average market price in the previous 24 hours.
 
 
 ### Is there any refund fee?
 
-When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a quest running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
+When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a task running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
 
 
 ### What do the terms “working” hunters and “reserved rewards” mean?
 
-When a hunter joins your quest, he/she has a time limit to submit the quest proof. During that time, the quest reward is reserved for the hunter. The hunter who joined but didn’t submit the proof yet is called a “working” hunter. If the hunter doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your quest reward pool. 
+When a worker joins your task, he/she has a time limit to submit the task proof. During that time, the task reward is reserved for the worker. The worker who joined but didn’t submit the proof yet is called a “working” worker. If the worker doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your task reward pool. 
 
 
-### Can I use my USD Point rewards on My Credit to pay the quest creation?
+### Can I use my USD Point rewards on My Credit to pay the task creation?
 
-You cannot pay the quest creation from the rewards you earned from your hunter activities due to legal issues. In order to use your rewards to pay the quest, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Reviewhunt coupon that can be directly used for the quest creation.
+You cannot pay the task creation from the rewards you earned from your worker activities due to legal issues. In order to use your rewards to pay the task, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Nomadtask coupon that can be directly used for the task creation.
 
 
 ### Why does the maximum payout increase over time?
 
-Reviewhunt increases the maximum reward price within your budget in order to make your quest more appealing for hunters to join and complete your quest. The increase rate varies on multiple factors, such as the level of completion, target duration of the quest, performance data, etc. When you initially make your quest, Reviewhunt shows you the estimated price range and the range of total participants. The final result of your quest is guaranteed to be in the range of the given estimation. The maximum reward price may increase faster when your quest completion period is shorter and/or participation rate is low.
-
-
+Nomadtask increases the maximum reward price within your budget in order to make your task more appealing for hunters to join and complete your task. The increase rate varies on multiple factors, such as the level of completion, target duration of the task, performance data, etc. When you initially make your task, Nomadtask shows you the estimated price range and the range of total participants. The final result of your task is guaranteed to be in the range of the given estimation. The maximum reward price may increase faster when your task completion period is shorter and/or the participation rate is low.
