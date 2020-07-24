@@ -247,7 +247,7 @@ Once your task has met the criteria above, the "Request Refund" button will be a
 
 ### Is there any refund fee?
 
-When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a task running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
+When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a task running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy).
 
 
 ### What do the terms “working” workers and “reserved rewards” mean?
