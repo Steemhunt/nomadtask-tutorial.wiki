@@ -8,7 +8,7 @@
 
 5. Do not submit non-relevant proofs to the task instruction, plagiarise or fake your content, appeal to the maker without any valid appeal reasons, or interrupt the task operation. If you do any of these things, we can blacklist your account. If blacklisted, you won't be able to receive Rewards from your Task approval or withdraw the USD Point displayed on the My Credit section.
 
-6. Makers can report your submission if they think it is an abusing attempt or your proof submission is far lower than the standard quality. If your account is reported for more than three times by different makers, you will be permanently banned from using Nomadtask. This decision is final and your ban won't be uplifted for any reason. For more details, please read the [Blacklist Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Blacklist-Policy).
+6. Makers can report your submission if they think it is an abusing attempt or your proof submission is far lower than the standard quality. If your account is reported for more than three times by different makers, you will be permanently banned from using Nomadtask. This decision is final and your ban won't be uplifted for any reason. For more details, please read the [Blacklist Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Blacklist-Policy).
 
 7. Please check carefully that you are qualified to run this task. In each task, there may be specific requirements that define which workers can join the task (e.g. device type, minimum number of followers of your social channel, language, etc.).
 
