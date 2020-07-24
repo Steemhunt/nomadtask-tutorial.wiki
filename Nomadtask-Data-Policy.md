@@ -6,7 +6,7 @@ Nomadtask ("us", "we", or "our") operates the [https://nomadtask.com/](https://n
 
 This page is to inform you of our policies regarding the collection, use, and disclosure of personal data when you use our Services and the choices you have associated with that data.
 
-We use your data to provide and improve our Services. By using the Service, you agree to the collection and use of information in accordance with this policy. Unless otherwise defined in this Data Policy, terms used in this Data Policy have the same meanings as in our [Terms](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Nomadtask-Terms) .
+We use your data to provide and improve our Services. By using the Service, you agree to the collection and use of information in accordance with this policy. Unless otherwise defined in this Data Policy, terms used in this Data Policy have the same meanings as in our [Terms](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Nomadtask-Terms) .
 
 ## Definitions
 
