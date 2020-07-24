@@ -49,7 +49,7 @@ We may, from time to time, and without notice, change or add to the Website or t
 
 Before using the Website, you must read the whole Terms, the Website policies and all linked information.
 
-You must read and accept all of the terms in, and linked to, this Terms, the Nomadtask [Data Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Nomadtask-Data-Policy)  and all Website policies. By accepting this Terms as you access our Website, you agree that this Terms will apply whenever you use the Website, or when you use the tools we make available to interact with the Website. Some Websites may have additional or other terms that we provide to you when you use those services.
+You must read and accept all of the terms in, and linked to, this Terms, the Nomadtask [Data Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Nomadtask-Data-Policy)  and all Website policies. By accepting this Terms as you access our Website, you agree that this Terms will apply whenever you use the Website, or when you use the tools we make available to interact with the Website. Some Websites may have additional or other terms that we provide to you when you use those services.
 
 ## Eligibility
 
@@ -245,7 +245,7 @@ Task is a general mission created by a Maker so that Workers can perform a certa
 
 It is the Makers responsibility to fully understand each Task category, and choose the right category for the task mission that the Maker set. Nomadtask has no liability or responsibility for the misled or low quality Task submissions due to the wrong category choice. The categories may be updated or deleted from time to time, and without notice.
 
-A Maker must read and agree to the [Makers Guidelines](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Makers-Guidelines) and [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy) before joining a Task. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the [Makers Guidelines](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Makers-Guidelines).
+A Maker must read and agree to the [Makers Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Makers-Guidelines) and [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy) before joining a Task. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the [Makers Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Makers-Guidelines).
 
 It is the Makers responsibility to provide well-written Task Instructions for the Workers who join and perform the Task. The instruction must be simple and clear to understand, and describe all necessary information that the Worker should know to provide the right Task Proof. Makers are also responsible to provide a clear screenshot example that is approachable from the Worker.
 
@@ -263,7 +263,7 @@ From the Task operation, you may encounter an abusive or not preferable user. We
 
 A Task reward will be distributed automatically to the Worker's My Credit after 4 hours from the time when the Maker approve the Proof submission. The Task will expire when there is not sufficient budget left to accept more Workers to join. In this case, the Maker can add more budget to keep running the Task. If not, the Task will be finished.
 
-A Maker is responsible to set the right amount of the minimum Task Reward based on the level of completion. The minimum reward that is too low may result in a low number of participants, which result in delaying Task completion. For the refund information about your task budget as a Maker, please refer to the [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/blob/master/refund.md).
+A Maker is responsible to set the right amount of the minimum Task Reward based on the level of completion. The minimum reward that is too low may result in a low number of participants, which result in delaying Task completion. For the refund information about your task budget as a Maker, please refer to the [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy).
 
 ## Access & Interference
 
@@ -279,7 +279,7 @@ Additionally, you agree that you will not:
 
 ## Privacy
 
-We use your information as described in the Nomadtask [Data Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Nomadtask-Data-Policy). If you object to your information being transferred or used in this way then you must not use our services. For the avoidance of doubt, your name and personal details shall be used for identity purposes in the normal course of conducting business in this online marketplace. This may include on invoices and purchase orders including but not limited to between transacting parties, including those automatically generated on awarding, accepting and payment.
+We use your information as described in the Nomadtask [Data Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Nomadtask-Data-Policy). If you object to your information being transferred or used in this way then you must not use our services. For the avoidance of doubt, your name and personal details shall be used for identity purposes in the normal course of conducting business in this online marketplace. This may include on invoices and purchase orders including but not limited to between transacting parties, including those automatically generated on awarding, accepting and payment.
 
 ## Indemnity
 
