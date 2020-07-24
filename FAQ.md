@@ -1,13 +1,13 @@
 This article addresses frequently-asked questions for using [Nomadtask](http://nomadtask.com/). If you have a question that isn’t answered here, you can ask directly in our communities via [Discord](https://discord.gg/mWXpgks) or [Telegram](https://t.me/steemhunt). You can also send us an email via [admin@hunt.town](mailto:admin@hunt.town).
 
 
-## 1. Hunters
+## 1. Workers
 
 ### How to work as a Worker
 
-In Nomadtask, you can earn rewards by completing marketing quests. The users who join the task are called Hunters. The basic flow to complete the task is as below:
+In Nomadtask, you can earn rewards by completing marketing tasks. The users who join the task are called Workers. The basic flow to complete the task is as below:
 
-1. Explore ongoing quests on the [main page](https://nomadtask.com)
+1. Explore ongoing tasks on the [main page](https://nomadtask.com)
 2. Read the task instruction carefully and click the join button
 3. Submit your task proof before the deadline noted on the submission panel
 4. Once your submission is approved by the maker, you will earn the USD Point rewards that you can find on your “My Credit” page.
@@ -127,7 +127,7 @@ We run a blacklist to prevent the abuse of Rewards from Task activities and main
 
 ### Can I still use Nomadtask even though my account has been suspended?
 
-Even if you are blacklisted, you can still use our platform as a maker (creating quests), however, you won't be able to receive Rewards from your Task approvals or withdraw the USD Point displaying in the My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
+Even if you are blacklisted, you can still use our platform as a maker (creating tasks), however, you won't be able to receive Rewards from your Task approvals or withdraw the USD Point displaying in the My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). **Please ONLY appeal your blacklisted account if you have NOT violated ANY of the rules mentioned above. You can ONLY appeal via EMAIL - admin@hunt.town. If you appeal through any other channel your email or chat account will be blocked in our community channels.**
 
 
 ### How can I delete my account?
@@ -164,7 +164,7 @@ You can appeal to the maker directly by sending an email. On the task page, ther
 
 ### How does this work?
 
-Workers, also known as “Hunters,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Hunters receive their rewards in the form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Nomadtask site (Gift cards and shop features are in progress).
+Workers, also known as “Nomads,” can join the marketing tasks posted by makers and complete the missions in exchange for a rate set by the maker. Workers receive their rewards in the form of USD (United State Dollar) Point that can be transferred into cryptocurrencies (HUNT, ETH) or gift cards, or used to purchase some products merchandised on the Nomadtask site (Gift cards and shop features are in progress).
 
 
 ### What is the necessary information to create a task?
@@ -181,15 +181,15 @@ Add the target link that your task is related to. It can be your website, an app
 You can upload multiple screenshots that show your product or the target site.
 
 **Select your target language**
-* All: Hunters from all countries will be able to join your task
-* English only: Only hunters who understand English will be able to join your task
-* Korean only: Only hunters who understand Korean will be able to join your task
+* All: Workers from all countries will be able to join your task
+* English only: Only workers who understand English will be able to join your task
+* Korean only: Only workers who understand Korean will be able to join your task
 
 **Types of proof**
-Hunters will submit materials to show that he/she has successfully completed the task that you requested via your task instructions. You can choose what types of proofs hunters should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
+Workers will submit materials to show that he/she has successfully completed the task that you requested via your task instructions. You can choose what types of proofs workers should submit among a screenshot, video, link (URL), or text (words). You can select multiple proof types.
 
 **Task Instruction**
-You should write simple and clear task instructions. Any information that requires hunters to complete the task should be included. In general, you may need to add this information:
+You should write simple and clear task instructions. Any information that requires workers to complete the task should be included. In general, you may need to add this information:
 
 1. Steps to complete the task mission
 2. Requirements for the proof submission (How to prepare the proof materials)
@@ -199,7 +199,7 @@ You should write simple and clear task instructions. Any information that requir
 You can provide a perfect example of the screenshot that includes all the criteria you’ve mentioned in your task instruction. Only one example can be shown in order to minimise confusions.
 
 **Minimum Task Reward**
-You can set the minimum reward price per worker who successfully completes your task and gets approved by you. The range is $0.2 to $1,000. If your set reward is too low compared to the level of task mission difficulty, hunters may not participate in your task. Occasionally, Nomadtask will increase the reward price (within your budget) in order to find more hunters to join and complete your task as planned. When you decide on the minimum task reward and total task budget, you can see the range of estimation for your task and the total number of hunters.
+You can set the minimum reward price per worker who successfully completes your task and gets approved by you. The range is $0.2 to $1,000. If your set reward is too low compared to the level of task mission difficulty, workers may not participate in your task. Occasionally, Nomadtask will increase the reward price (within your budget) in order to find more workers to join and complete your task as planned. When you decide on the minimum task reward and total task budget, you can see the range of estimation for your task and the total number of workers.
 
 
 ### What is Moderation?
@@ -214,7 +214,7 @@ You must complete the moderation process (approve or reject) for each submission
 
 ### What are the rules for rejecting submissions?
 
-You can only reject a hunters submission based on what you listed as a requirement in the task instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Worker whose rejection reason was not clearly described in your task instructions, we may change the moderation result forcibly.
+You can only reject a workers submission based on what you listed as a requirement in the task instruction. You must provide a valid reason to reject the submission. If we receive an appeal from a Worker whose rejection reason was not clearly described in your task instructions, we may change the moderation result forcibly.
 
 
 ### I received an email saying “You have received an appeal to your recent moderation.” What should I do?
@@ -231,7 +231,7 @@ On the other hand, you can also reject some approved submissions before the rewa
 
 ### When will my task be finished?
 
-Your task will expire when there is not sufficient budget to accept more hunters to join. In this case, you can top up your budget to keep the task running. If not, your task will automatically finish.
+Your task will expire when there is not sufficient budget to accept more workers to join. In this case, you can top up your budget to keep the task running. If not, your task will automatically finish.
 
 
 ### I want to request a refund. How?
@@ -239,7 +239,7 @@ Your task will expire when there is not sufficient budget to accept more hunters
 Please note that you can only request a refund after meeting the following conditions:
 
 1. You should pause the task.
-2. All pending hunters who have joined the task but did not submit their proof yet must be moderated. It may take up to 24 hours after pausing your task for the pending hunters to complete the task.
+2. All pending workers who have joined the task but did not submit their proof yet must be moderated. It may take up to 24 hours after pausing your task for the pending workers to complete the task.
 3. You should finish all the moderation properly.
 
 Once your task has met the criteria above, the "Request Refund" button will be active and you can claim your refundable amount. The refund will be processed via the same method of payment. The conversion rate is calculated based on the average market price in the previous 24 hours.
@@ -250,16 +250,16 @@ Once your task has met the criteria above, the "Request Refund" button will be a
 When you request a refund, there will be an applied daily deduction to your refundable amount to prevent a task running too long in a low quality way. For more details, please read this [Refund Policy](https://github.com/Steemhunt/reviewhunt-tutorial/wiki/Refund-Policy).
 
 
-### What do the terms “working” hunters and “reserved rewards” mean?
+### What do the terms “working” workers and “reserved rewards” mean?
 
 When a worker joins your task, he/she has a time limit to submit the task proof. During that time, the task reward is reserved for the worker. The worker who joined but didn’t submit the proof yet is called a “working” worker. If the worker doesn’t submit the result within the time limit or gets rejected, the reserved reward goes back to your task reward pool. 
 
 
 ### Can I use my USD Point rewards on My Credit to pay the task creation?
 
-You cannot pay the task creation from the rewards you earned from your worker activities due to legal issues. In order to use your rewards to pay the task, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows hunters to withdraw the rewards as a Nomadtask coupon that can be directly used for the task creation.
+You cannot pay the task creation from the rewards you earned from your worker activities due to legal issues. In order to use your rewards to pay the task, you should withdraw the rewards first, and then send the amount to the payment wallet. We may add a new feature that allows workers to withdraw the rewards as a Nomadtask coupon that can be directly used for the task creation.
 
 
 ### Why does the maximum payout increase over time?
 
-Nomadtask increases the maximum reward price within your budget in order to make your task more appealing for hunters to join and complete your task. The increase rate varies on multiple factors, such as the level of completion, target duration of the task, performance data, etc. When you initially make your task, Nomadtask shows you the estimated price range and the range of total participants. The final result of your task is guaranteed to be in the range of the given estimation. The maximum reward price may increase faster when your task completion period is shorter and/or the participation rate is low.
+Nomadtask increases the maximum reward price within your budget in order to make your task more appealing for workers to join and complete your task. The increase rate varies on multiple factors, such as the level of completion, target duration of the task, performance data, etc. When you initially make your task, Nomadtask shows you the estimated price range and the range of total participants. The final result of your task is guaranteed to be in the range of the given estimation. The maximum reward price may increase faster when your task completion period is shorter and/or the participation rate is low.
