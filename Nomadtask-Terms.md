@@ -219,7 +219,7 @@ We run a blacklist to prevent abusing of Rewards from the Task activities and ma
 7.  Your Trust Score becomes 0%.
 8.  for any other reason(s) that may harm on the overall Nomadtask website and business operation.
 
-Even if you are blacklisted, you can still use our platform as a maker (creating tasks), however, you won't be able to receive Rewards from your Task approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). You can also appeal via #reviewhunt channel if you think you did not commit any of the actions above.
+Even if you are blacklisted, you can still use our platform as a maker (creating tasks), however, you won't be able to receive Rewards from your Task approval and withdraw the USD Point displaying on My Credit section. We announce the blacklist via #blacklist channel in our [Discord Group](https://discord.gg/mFe5GPy). You can also appeal via #nomadtask channel if you think you did not commit any of the actions above.
 
 ## Fees & Services
 
