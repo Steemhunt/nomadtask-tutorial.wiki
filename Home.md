@@ -62,8 +62,8 @@ Workers, also known as “Nomads,” can join the marketing tasks posted by make
 
 
 # Guidelines
-- For hunters: https://github.com/Steemhunt/nomadtask-tutorial/wiki/Workers-Guidelines
-- For makers: https://github.com/Steemhunt/nomadtask-tutorial/wiki/Makers-Guidelines
+- For hunters: https://github.com/Steemhunt/nomadtask-tutorial/wiki/Worker-Guidelines
+- For makers: https://github.com/Steemhunt/nomadtask-tutorial/wiki/Maker-Guidelines
 
 # FAQ
 https://github.com/Steemhunt/nomadtask-tutorial/wiki/FAQ
