@@ -245,7 +245,7 @@ Task is a general mission created by a Maker so that Workers can perform a certa
 
 It is the Makers responsibility to fully understand each Task category, and choose the right category for the task mission that the Maker set. Nomadtask has no liability or responsibility for the misled or low quality Task submissions due to the wrong category choice. The categories may be updated or deleted from time to time, and without notice.
 
-A Maker must read and agree to the [Makers Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Makers-Guidelines) and [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy) before joining a Task. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the [Makers Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Makers-Guidelines).
+A Maker must read and agree to the [Maker Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Maker-Guidelines) and [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy) before joining a Task. We have no responsibility to any unwanted results that are caused because the Maker did not follow, or violated the rules outlined in the [Maker Guidelines](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Maker-Guidelines).
 
 It is the Makers responsibility to provide well-written Task Instructions for the Workers who join and perform the Task. The instruction must be simple and clear to understand, and describe all necessary information that the Worker should know to provide the right Task Proof. Makers are also responsible to provide a clear screenshot example that is approachable from the Worker.
 
