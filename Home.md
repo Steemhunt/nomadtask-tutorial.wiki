@@ -7,9 +7,6 @@ Workers, also known as “Nomads,” can join the marketing tasks posted by make
 
 ## English
 
-### Articles
-- JonSnow: [ReviewHunt - Easy Rewards For Simple Tasks (Up to $80 in current tasks)](https://read.cash/@JonSnow/reviewhunt-easy-rewards-for-simple-tasks-up-to-80-in-current-tasks-e622b22b)
-
 ### Video tutorials
 - Aleena Rais Live: [Make Money Online On The Website - Reviewhunt || REVIEW & TUTORIAL](https://www.youtube.com/watch?v=5F2tcF2xOls)
 - Earn Money with Aiza (ENG Sub): [EARN UP $50 FREE MONEY per Quest! Paano kumita ng P2500 sa paggawa lang ng mga tasks?](https://www.youtube.com/watch?v=_mUAs6dlkbY)
