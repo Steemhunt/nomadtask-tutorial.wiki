@@ -25,14 +25,17 @@ Your task must be achievable by any workers based on your task instructions. If 
 ## 9. Illegal Task
 We can refuse to run any tasks that are related to areas considered illegal in some countries, such as gambling, scams, Ponzi schemes, malware, phishing, illegal drugs, etc.
 
-## 10. Risk in Using Nomadtask
-Please note that some services do not allow reward-based marketing services, including Nomadtask. You need to check its Terms before you run your task on Nomadtask, which may potentially put your channel/product at risk. You are fully responsible for making the task, and you are not able to make claims to workers or Nomadtask about your suspension from running the task. Also, if your service/product is suspended, you cannot reject legitimate submissions that properly followed your task instructions. **Please check the terms or any rules from your channel or platform service before you launch your task.**
+## 10. Risks when Using Nomadtask
+Please note that some services do not allow reward-based marketing services, including Nomadtask. You need to check the Terms of the platform you’re using before you run your task on Nomadtask, to prevent any risk to your channel/product. You are fully responsible for making the task, workers and Nomadtask cannot be held responsible for any suspensions. We are not liable for any loss or damage suffered. Also, if your service/product is suspended, you cannot reject legitimate submissions that properly followed your task instructions. **Remember to check the terms or any rules from your channel or platform service before you launch your task.**
 
-## 11. Request Refund
+## 11. Public Presence Risk
+Please note that Nomadtask is open to the public. When your service uses Nomadtask the information about your task can be seen publicly, which may lead to unwanted risk in your business such as your reputational damages. You must fully understand and agree that workers and Nomadtask are not liable to the risks or damages incurred using Nomadtask.
+
+## 12. Request Refund
 When you request a refund, a daily deduction will be applied to your refundable amount to prevent a task running too long in a low quality way. Your refundable amount will be calculated based on the “Remaining Balance” minus the daily deduction, which is calculated by 1/30th each day. For more details, please read the [Refund Policy](https://github.com/Steemhunt/nomadtask-tutorial/wiki/Refund-Policy).
 
-## 12. Limitation of Editing Instructions
+## 13. Limitation of Editing Instructions
 Once you launch your task, you're not allowed to completely change your task instructions. Only a minor edit such as spelling errors or adding more information is allowed. Also you’re not allowed to reject a submission that followed the old instructions. If we receive a claim from a worker whose submission was rejected because of a change in instructions, we can forcibly approve the submission without giving notice to you.
 
-## 13. Left Budget Transfer
+## 14. Left Budget Transfer
 You can transfer your left-over budget to another task that is created under the same Nomadtask account. To do so, please email admin@hunt.town from your Nomadtask email and include detailed information such as the amount of budget you want to transfer and the task links you want to transfer the money from and to.
