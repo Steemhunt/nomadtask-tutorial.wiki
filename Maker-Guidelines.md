@@ -39,3 +39,6 @@ Once you launch your task, you're not allowed to completely change your task ins
 
 ## 14. Left Budget Transfer
 You can transfer your left-over budget to another task that is created under the same Nomadtask account. To do so, please email admin@hunt.town from your Nomadtask email and include detailed information such as the amount of budget you want to transfer and the task links you want to transfer the money from and to.
+
+## 15. No Copying Task Instructions
+You're responsible for providing detailed task instructions in your own words. It's not allowed to simply copy someone else's task instructions (this includes the text and images). If we receive a report that shows you have plagiarised someone else's instructions, we can remove your task.
