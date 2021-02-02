@@ -30,9 +30,18 @@ Workers, also known as “Nomads,” can join the marketing tasks posted by make
 - 어빠머해 (고팍스 출금): [리뷰헌트 크레딧 고팍스 거래소 이더리움 이용한 실제 출금 후기](https://blog.naver.com/netitin/221834359372)
 
 ### Video tutorials
+- 절약왕 정약용: [재택 부업! 하루 30분으로 월80만원 돈버는 방법 (퇴근후 집에서 가능한 직장인 투잡 알바 추천)](https://www.youtube.com/watch?v=qb4zBKHwdQ0)
+- 신사임당: [자는 동안에도 돈 버는 5가지 방법 (포리얼)](https://youtu.be/zjr5nTaPtCM?t=40)
 - 닥터구구 돈버는 대학생: [역대급 부업 사이트 | 디지털노마드로 외화벌이 돈버는법](https://www.youtube.com/watch?v=KHKPTHlidn0)
 - 포리얼TV: [하루 30분으로 외화를 버는 꿀부업, 스팀헌트와 리뷰헌트 부업 얼마나 벌까?](https://www.youtube.com/watch?v=5s0WUo8h9yE)
 - 훈노보노: [내 방에서 돈 버는 법 | 디지털노마드? 티끌모아 태산?! 외화벌이&부업&재택알바 리뷰헌트](https://www.youtube.com/watch?v=InAAo7ucGG0)
+- 유일만 - 유부남 일억 만들기:
+  - [노마드태스크(구 리뷰헌트) 이 영상 하나로 끝!](https://www.youtube.com/watch?v=MlSK4006D_o)
+  - [아무도 알려주지 않는 노마드태스크(구 리뷰헌트)의 모든것](https://www.youtube.com/watch?v=R3uU4hYDBt0)
+- 라오유튜브:
+  - [[디지털 노마드] 노마드 태스크 회원가입만 해도 돈이 들어오는 방법 달 120만원 가능 [Ep.1]](https://www.youtube.com/watch?v=7rNv0pOXzjE&t=6s)
+  - [[디지털 노마드] 노마드 태스크 회원가입만 해도 돈이 들어오는 방법 달 120만원 가능 [Ep.2]](https://www.youtube.com/watch?v=48E76nZnR9o&t=1s)
+- 디지털노예드: [퇴근 후 부업! 30분 만에 만원벌기! 노마드태스크 하는 법](https://www.youtube.com/watch?v=hpdPldHYF3M)
 
 
 # Tutorial for Makers
