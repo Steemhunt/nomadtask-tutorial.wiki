@@ -1,5 +1,3 @@
-# Refund Policy
-
 *(하단에 한글 번역 추가)*
 
 By using Nomadtask as a Maker who creates a Task, you are covered by this refund policy as follows:
