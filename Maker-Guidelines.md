@@ -46,6 +46,8 @@ You can transfer your left-over budget to another task that is created under the
 You're responsible for providing detailed task instructions in your own words. It's not allowed to simply copy someone else's task instructions (this includes the text and images). If we receive a report that shows you have plagiarised someone else's instructions, we can remove your task.
 
 <hr>
+# 메이커 가이드라인
+
 본 메이커 가이드라인은, 노마드태스크에서 태스크를 운영하는 메이커들이 반드시 숙지해야 할 정책들 입니다. 하단 정책 위반시 진행중인 태스크가 쉐도우밴 (메인 리스트에 노출이 안되는 규제) 또는 삭제 처리될 수 있습니다. 가이드라인을 위반하여 태스크가 삭제되는 경우 환불이 불가능하오니 태스크를 운영하기 전에 아래 정책 사항을 반드시 숙지한 후 운영해 주시기 바랍니다.
 
 ## 1. 간결하고 명확한 태스크 지시시항
