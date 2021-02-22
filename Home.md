@@ -30,6 +30,7 @@ Workers, also known as “Nomads,” can join the marketing tasks posted by make
   - [[디지털 노마드] 노마드 태스크 회원가입만 해도 돈이 들어오는 방법 달 120만원 가능 [Ep.1]](https://www.youtube.com/watch?v=7rNv0pOXzjE&t=6s)
   - [[디지털 노마드] 노마드 태스크 회원가입만 해도 돈이 들어오는 방법 달 120만원 가능 [Ep.2]](https://www.youtube.com/watch?v=48E76nZnR9o&t=1s)
 - 디지털노예드: [퇴근 후 부업! 30분 만에 만원벌기! 노마드태스크 하는 법](https://www.youtube.com/watch?v=hpdPldHYF3M)
+- 따뜻한 자유: [앱테크보다 나은 노마드태스크로 매달 커피 값 벌어보자](https://www.youtube.com/watch?v=6VegttuJa0Y)
 
 ### Articles
 - 휘야: [리뷰헌트 실사용 후기](https://blog.naver.com/ssindw/221989023385)
