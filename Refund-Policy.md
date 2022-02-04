@@ -18,7 +18,7 @@ Please note that you can only request a refund after meeting the following condi
 2. All pending workers who have joined the task but did not submit their proof yet must be moderated. It may take up to 10 days after pausing your task for the pending workers to complete the task (based on the setting of "Time given to workers to submit their proofs" that you made).
 3. You should finish all the moderation properly.
 
-*You can only request a refund for a budget greater than $2.
+*You can only request a refund for a budget greater than $2. <br>
 *Any purchase via coupon payment will NOT be refundable.
 
 Once your task has met the criteria above, the "Request Refund" button will be active and you can claim your refundable amount. The refund will be processed via the same method of payment. The conversion rate is calculated based on the average market price in the previous 24 hours.
