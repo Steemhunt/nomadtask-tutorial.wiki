@@ -19,6 +19,7 @@ Please note that you can only request a refund after meeting the following condi
 3. You should finish all the moderation properly.
 
 *You can only request a refund for a budget greater than $2.
+*Any purchase amount via coupon payment will NOT be refundable.
 
 Once your task has met the criteria above, the "Request Refund" button will be active and you can claim your refundable amount. The refund will be processed via the same method of payment. The conversion rate is calculated based on the average market price in the previous 24 hours.
 
@@ -45,3 +46,4 @@ Once your task has met the criteria above, the "Request Refund" button will be a
 5) 환불시 환율은 해당 시점에서 직전 24시간 평균 가격으로 계산됩니다.  
 6) 환불은 잔여 예산이 $2 이상일 경우에만 신청 가능합니다.
 7) 환불 처리가 끝난 태스크의 경우에는 "환불됨" 상태로 전환되어 잔여 리워드가 0이 되어 태스크가 비활성화됩니다.
+8) 쿠폰으로 결제하신 금액은 환불 대상이 아닙니다.
