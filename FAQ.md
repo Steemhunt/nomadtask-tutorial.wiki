@@ -86,7 +86,7 @@ Yes. In that case, please send an email via admin@hunt.town by including your No
 
 ### Is there any minimum amount to withdraw my rewards?
 
-The minimum withdrawal amount is $5. Also, an exchange deposit wallet that you’re using may require a minimum deposit amount. So, it’s less risky to withdraw a larger amount.
+The minimum withdrawal amount is $1. Also, an exchange deposit wallet that you’re using may require a minimum deposit amount. So, it’s less risky to withdraw a larger amount.
 
 
 ### What is Trust Score?
